@@ -4,15 +4,15 @@
 
 Agents, retrieval, browser automation, APIs, and the interface people actually use. I like taking a messy workflow and turning it into something someone can run without me sitting next to them.
 
-[Portfolio & demos](https://nawap.dev) · [LinkedIn](https://www.linkedin.com/in/nawap-bastola/) · [Say hello](https://nawap.dev/#contact)
+[Portfolio & demos](https://nawap.me) · [LinkedIn](https://www.linkedin.com/in/nawap-bastola/) · [Say hello](https://nawap.me/#contact)
 
 ## A few things I've built
 
-**[BusinessFrame — AI-assisted Google Ads](https://nawap.dev/work/businessframe)**  
+**[BusinessFrame — AI-assisted Google Ads](https://nawap.me/work/businessframe)**  
 Website → business analysis → campaign setup → ongoing review. I built the full stack, with campaigns created paused and a human approval step before launch. The interesting part: deciding where the agent has to stop.  
 `Next.js` `FastAPI` `LangGraph` `Google Ads API`
 
-**[ZenAI — ask your database a question](https://nawap.dev/work/text-to-bi)**  
+**[ZenAI — ask your database a question](https://nawap.me/work/text-to-bi)**  
 A text-to-SQL and visualization assistant I led for Aqore through Mandala Labs. Retrieval checks, SQL validation and repair, streamed answers, and model routing. Because a query that runs successfully can still answer the wrong question.  
 `Angular` `FastAPI` `PostgreSQL` `PydanticAI`
 
@@ -33,8 +33,8 @@ I care about inspectable failures, useful tests, and knowing what an agent is al
 
 ## On my desk
 
-Tinkering with a Raspberry Pi desk pet. Apparently a [pixel cat in my portfolio](https://nawap.dev/chatbot) wasn't enough. 🐈
+Tinkering with a Raspberry Pi desk pet. Apparently a [pixel cat in my portfolio](https://nawap.me/chatbot) wasn't enough. 🐈
 
 ---
 
-Open to full-stack AI and automation work. [Tell me what you're building.](https://nawap.dev/#contact)
+Open to full-stack AI and automation work. [Tell me what you're building.](https://nawap.me/#contact)
