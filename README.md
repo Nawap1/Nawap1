@@ -8,21 +8,9 @@ Agents, retrieval, MCP tooling, evals, APIs, and the interface people actually u
 
 ## Open-source & 2026 showcase
 
-**[agent-release-gate — evals & release gate for MCP agents](https://github.com/Nawap1/agent-release-gate)** · [Live HTML report](https://nawap1.github.io/agent-release-gate/)  
-An MCP clinic environment with 27 checked tasks, repeated runs, a hardened tool layer, a SQLite-backed release gate that blocks regressions, and an inspectable trace report tested on local Qwen3 runs.  
-`Python` `MCP` `SQLite` `Evals`
-
 **[ClinicLine — after-hours AI voice receptionist](https://github.com/Nawap1/dental_receptionist)**  
 A voice receptionist for dental clinics built with LiveKit SIP/WebRTC, multi-agent routing, FastAPI, and a Next.js 15 dashboard — includes a `$0` local Docker demo mode with synthetic calls.  
 `LiveKit` `FastAPI` `Next.js` `Docker` `Python` `TypeScript`
-
-**[kaggle-harness-template — manifest-checked ML eval loop](https://github.com/Nawap1/kaggle-harness-template)**  
-A reusable evaluation and experiment harness template for ML competitions with frozen-file manifest verification, repeatable validation checks, and clean CI.  
-`Python` `MLOps` `Evaluation Harness`
-
-**[switch-map — tracking AI tool switching on Hacker News](https://github.com/Nawap1/switch-map)** · [Live visualization](https://nawap1.github.io/switch-map/)  
-Interactive Sankey visualization built from aggregated public Hacker News discussion data, with zero paid API calls and a clean static web view.  
-`Python` `Data Visualization` `HTML/JS`
 
 ## Production case studies
 
